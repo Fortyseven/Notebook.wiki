@@ -4,6 +4,9 @@
 ##Shaders
 * Joys of Using World Space/Procedural UVs - http://www.blog.radiator.debacle.us/2012/01/joys-of-using-world-space-procedural.html
 
+#Audio
+* Unity Audio Tips - http://www.gameaudio101.com/Unity-Audio-Tips.php
+
 #AI
 * RAIN - http://rivaltheory.com/rain/
 
