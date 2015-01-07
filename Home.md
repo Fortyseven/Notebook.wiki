@@ -1,5 +1,7 @@
-A wiki notebook for personal quick reference.
+#Home
+> _A gamedev wiki notebook for personal quick reference._
 
+* [[Work]]
 * [[Graphics]]
 * [[Audio]]
 * [[Tools]]
