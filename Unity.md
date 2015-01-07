@@ -1,4 +1,4 @@
-<img src="http://i.imgur.com/51mpl2V.png" width="320" align="right">
+<img src="http://i.imgur.com/51mpl2V.png" width="320">
 
 #Graphics
 ##Shaders
