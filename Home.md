@@ -1,5 +1,6 @@
-#Home
-> _A gamedev wiki notebook for personal quick reference._
+<img src="http://i.imgur.com/Yx8XWLJ.png"> <img src="http://i.imgur.com/3gpIDod.jpg"/>
+
+> _A gamedev wiki notebook for personal quick reference. Accuracy not guaranteed._
 
 * [[Work]]
 * [[Graphics]]
