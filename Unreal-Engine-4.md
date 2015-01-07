@@ -1,3 +1,4 @@
+<img src="http://i.imgur.com/MSzXu2D.png" width="320"/>
 #Official
 * Twitch.TV - http://www.twitch.tv/unrealengine
 
