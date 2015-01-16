@@ -3,6 +3,7 @@
 > _A gamedev wiki notebook for personal quick reference. Accuracy not guaranteed._
 
 * [[Work]]
+* [[CSharp]]
 * [[Graphics]]
 * [[Audio]]
 * [[Tools]]
