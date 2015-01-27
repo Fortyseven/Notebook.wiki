@@ -1,4 +1,7 @@
 <img src="http://i.imgur.com/51mpl2V.png" width="320">
+#General
+##Data
+* _"Similarly, `ArrayList` and `Hashtable` should be avoided, especially if you want to publish to the Windows store, since those collection types are obsolete and have been removed from the version of .NET that's used for Windows store apps. ("Real" .NET is used in that particular case, rather than Mono.) Instead, use generic `List` and `Dictionary`, respectively."_ [[via](http://wiki.unity3d.com/index.php?title=Which_Kind_Of_Array_Or_Collection_Should_I_Use?)]
 
 #Graphics
 ##Vectors
