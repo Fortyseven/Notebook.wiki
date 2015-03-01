@@ -10,3 +10,4 @@
 * [[Tools]]
 * [[Unity]]
 * [[Unreal Engine 4]]
+* [[Inno Setup]]
